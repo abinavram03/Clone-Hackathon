@@ -1,6 +1,6 @@
-# FlowForge
+# Mission Master
 
-FlowForge is a modern project management and visual workflow workspace built for the haX.baby Clone Hackathon. It combines project tracking, a Kanban board, team management, activity history, and workspace settings in a clean, responsive UI.
+Mission Master is a modern project management and visual workflow workspace built for the haX.baby Clone Hackathon. It combines project tracking, a Kanban board, team management, activity history, and workspace settings in a clean, responsive UI.
 
 ## Features
 
